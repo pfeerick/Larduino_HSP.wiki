@@ -9,7 +9,7 @@
 ## About the 3.6c release:
 The [3.6c release](https://github.com/LGTMCU/Larduino_HSP/files/3333048/Larduino_HSP_v3.6c.zip) which was linked [in an issue](https://github.com/LGTMCU/Larduino_HSP/issues/4) basically rebases LGTMCU's work on the AVR 1.6.20 board support package, undoes some changes made in the master branch of their repo re: proper layout of the BSP, and seems to add an extra mode to two boards, possibly in relation to an EEPROM?
 
-From the releases `install.txt`:
+From the release's `install.txt`:
 >1. Features
 >* Support arduino > 1.8.x
 >* Support bootloader by optiboot
